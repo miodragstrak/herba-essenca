@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Botanical Intelligence Platform MVP
 
-## Getting Started
+Investor-ready prototype dashboard for an AgriTech SaaS platform focused on medicinal herbs used in cosmetics.
 
-First, run the development server:
+## Product Focus
+
+- Platform: Botanical Intelligence Platform
+- Pilot crop: Specialized chamomile for cosmetic ingredient production
+- Dashboard: Chamomile Intelligence Dashboard
+- Period: June 2026
+
+## Tech Stack
+
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Lucide React
+- Local JSON mock data only (no API, no database, no auth)
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+## Available Scripts
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm run start
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+app/
+	globals.css
+	layout.tsx
+	page.tsx
+components/
+	dashboard/
+data/
+	dashboard.json
+types/
+	dashboard.ts
+vercel.json
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Mock Data Strategy
 
-## Learn More
+All dashboard values are sourced from local JSON:
 
-To learn more about Next.js, take a look at the following resources:
+- `data/dashboard.json` contains KPI, parcel, chart, extraction, traceability, timeline, and sustainability data.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+No backend logic or external data calls are used.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+### GitHub
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Initialize and commit the repository:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+git add .
+git commit -m "Build Botanical Intelligence Platform MVP dashboard"
+```
+
+2. Create a new GitHub repository and push:
+
+```bash
+git remote add origin <your-repo-url>
+git branch -M main
+git push -u origin main
+```
+
+### Vercel
+
+1. Import the GitHub repository in Vercel.
+2. Vercel will auto-detect Next.js settings.
+3. Deploy with default build settings.
+
+Or deploy from CLI:
+
+```bash
+npm i -g vercel
+vercel
+```
+
+## Notes
+
+- The dashboard is intentionally frontend-only and demo-oriented.
+- The visual system is optimized for investor/product demo storytelling.

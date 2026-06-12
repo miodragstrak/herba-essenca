@@ -1,0 +1,330 @@
+{
+  "period": "Jun 2026",
+  "kpis": [
+    {
+      "id": "active-parcels",
+      "label": "Aktivne parcele",
+      "value": "12",
+      "trend": "+2",
+      "comparison": "u odnosu na prethodnu sezonu",
+      "direction": "up"
+    },
+    {
+      "id": "total-area",
+      "label": "Ukupna povrsina",
+      "value": "48.6 ha",
+      "trend": "+4.8%",
+      "comparison": "u odnosu na prethodnu sezonu",
+      "direction": "up"
+    },
+    {
+      "id": "predicted-yield",
+      "label": "Predvidjeni prinos",
+      "value": "72.4 tone",
+      "trend": "+9.1%",
+      "comparison": "u odnosu na prethodnu sezonu",
+      "direction": "up"
+    },
+    {
+      "id": "predicted-oil-yield",
+      "label": "Predvidjeni prinos ulja",
+      "value": "1,248 litara",
+      "trend": "+12.0%",
+      "comparison": "u odnosu na prethodnu sezonu",
+      "direction": "up"
+    },
+    {
+      "id": "active-compound-score",
+      "label": "Ocena aktivnih jedinjenja",
+      "value": "91%",
+      "trend": "+3 pts",
+      "comparison": "u odnosu na prethodnu sezonu",
+      "direction": "up"
+    },
+    {
+      "id": "sustainability-score",
+      "label": "Ocena odrzivosti",
+      "value": "88%",
+      "trend": "+5 pts",
+      "comparison": "u odnosu na prethodnu sezonu",
+      "direction": "up"
+    }
+  ],
+  "parcels": [
+    {
+      "id": "Parcel A",
+      "name": "Severno polje",
+      "coordinates": "44.8122N, 20.4676E",
+      "areaHa": 11.4,
+      "cropStage": "Rano cvetanje",
+      "healthScore": 94,
+      "status": "optimal",
+      "gis": {
+        "centroid": {
+          "lat": 44.8122,
+          "lng": 20.4676
+        },
+        "geohash": "srb3e9k4",
+        "elevationM": 138,
+        "slopePct": 2.4,
+        "soilZone": "Ilovasti pojas A1",
+        "boundary": [
+          { "lat": 44.813, "lng": 20.4668 },
+          { "lat": 44.8127, "lng": 20.4685 },
+          { "lat": 44.8116, "lng": 20.4682 },
+          { "lat": 44.8118, "lng": 20.4666 }
+        ]
+      }
+    },
+    {
+      "id": "Parcel B",
+      "name": "Istocno polje",
+      "coordinates": "44.8109N, 20.4698E",
+      "areaHa": 13.2,
+      "cropStage": "Vrh cvetanja",
+      "healthScore": 89,
+      "status": "watch",
+      "gis": {
+        "centroid": {
+          "lat": 44.8109,
+          "lng": 20.4698
+        },
+        "geohash": "srb3e9mt",
+        "elevationM": 142,
+        "slopePct": 1.7,
+        "soilZone": "Aluvijalna terasa B2",
+        "boundary": [
+          { "lat": 44.8117, "lng": 20.469 },
+          { "lat": 44.8112, "lng": 20.471 },
+          { "lat": 44.8101, "lng": 20.4707 },
+          { "lat": 44.8103, "lng": 20.4689 }
+        ]
+      }
+    },
+    {
+      "id": "Parcel C",
+      "name": "Recna parcela",
+      "coordinates": "44.8098N, 20.4654E",
+      "areaHa": 10.1,
+      "cropStage": "Kasni pupoljak",
+      "healthScore": 92,
+      "status": "optimal",
+      "gis": {
+        "centroid": {
+          "lat": 44.8098,
+          "lng": 20.4654
+        },
+        "geohash": "srb3e96v",
+        "elevationM": 131,
+        "slopePct": 0.9,
+        "soilZone": "Recni mulj C3",
+        "boundary": [
+          { "lat": 44.8105, "lng": 20.4648 },
+          { "lat": 44.8101, "lng": 20.4661 },
+          { "lat": 44.8092, "lng": 20.4659 },
+          { "lat": 44.8094, "lng": 20.4646 }
+        ]
+      }
+    },
+    {
+      "id": "Parcel D",
+      "name": "Juzni greben",
+      "coordinates": "44.8087N, 20.4709E",
+      "areaHa": 13.9,
+      "cropStage": "Rano cvetanje",
+      "healthScore": 81,
+      "status": "stress",
+      "gis": {
+        "centroid": {
+          "lat": 44.8087,
+          "lng": 20.4709
+        },
+        "geohash": "srb3e9mq",
+        "elevationM": 149,
+        "slopePct": 3.2,
+        "soilZone": "Peskovita ilovaca D4",
+        "boundary": [
+          { "lat": 44.8096, "lng": 20.4702 },
+          { "lat": 44.809, "lng": 20.4721 },
+          { "lat": 44.8079, "lng": 20.4718 },
+          { "lat": 44.8082, "lng": 20.4701 }
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "title": "Upozorenje za vreme berbe",
+      "message": "Obavite berbu na Parceli B u roku od 4 dana radi maksimalne koncentracije bisabolola.",
+      "severity": "high"
+    },
+    {
+      "title": "Fenoloska prognoza",
+      "message": "Ocekivani vrh cvetanja je izmedju 18. i 22. juna.",
+      "severity": "medium"
+    },
+    {
+      "title": "Preporuka za navodnjavanje",
+      "message": "Detektovan je vodni stres na Parceli D. Povecati ciklus navodnjavanja za 12% u naredna 72h.",
+      "severity": "high"
+    },
+    {
+      "title": "Prognoza prinosa",
+      "message": "Projekcija prinosa ulja je veca od sezonskog proseka za 12%.",
+      "severity": "low"
+    }
+  ],
+  "yieldForecast": [
+    {
+      "month": "Jan",
+      "actualYield": 6.2,
+      "predictedYield": 6.0
+    },
+    {
+      "month": "Feb",
+      "actualYield": 8.1,
+      "predictedYield": 8.4
+    },
+    {
+      "month": "Mar",
+      "actualYield": 10.5,
+      "predictedYield": 10.9
+    },
+    {
+      "month": "Apr",
+      "actualYield": 12.7,
+      "predictedYield": 13.1
+    },
+    {
+      "month": "May",
+      "actualYield": 14.9,
+      "predictedYield": 15.4
+    },
+    {
+      "month": "Jun",
+      "actualYield": 16.6,
+      "predictedYield": 18.6
+    }
+  ],
+  "compoundPrediction": [
+    {
+      "compound": "Chamazulene",
+      "concentration": 1.7
+    },
+    {
+      "compound": "Bisabolol",
+      "concentration": 3.9
+    },
+    {
+      "compound": "Apigenin",
+      "concentration": 2.8
+    },
+    {
+      "compound": "Flavonoids",
+      "concentration": 4.3
+    }
+  ],
+  "extractionBatches": [
+    {
+      "batchId": "CH-2026-001",
+      "harvestDate": "2026-06-04",
+      "dryingMethod": "Niskotemperaturni protok vazduha",
+      "extractionYield": "258 L",
+      "qualityScore": 94
+    },
+    {
+      "batchId": "CH-2026-002",
+      "harvestDate": "2026-06-06",
+      "dryingMethod": "Solarno potpomognuto",
+      "extractionYield": "244 L",
+      "qualityScore": 91
+    },
+    {
+      "batchId": "CH-2026-003",
+      "harvestDate": "2026-06-08",
+      "dryingMethod": "Hibridna trakasta susara",
+      "extractionYield": "249 L",
+      "qualityScore": 92
+    },
+    {
+      "batchId": "CH-2026-004",
+      "harvestDate": "2026-06-10",
+      "dryingMethod": "Niskotemperaturni protok vazduha",
+      "extractionYield": "251 L",
+      "qualityScore": 93
+    },
+    {
+      "batchId": "CH-2026-005",
+      "harvestDate": "2026-06-11",
+      "dryingMethod": "Vakumski potpomognuto",
+      "extractionYield": "246 L",
+      "qualityScore": 90
+    }
+  ],
+  "traceability": {
+    "batchId": "CH-2026-001",
+    "harvestDate": "2026-06-04",
+    "parcel": "Parcel B",
+    "extractionDate": "2026-06-07",
+    "laboratoryStatus": "Validirano - usaglaseno sa ISO 17025",
+    "products": [
+      "Umirujuci biljni serum",
+      "Krema sa kamilicom za zastitu barijere",
+      "Nocna emulzija za osetljivu kozu"
+    ]
+  },
+  "consumerTimeline": {
+    "title": "Pratite put vaseg sastojka",
+    "stages": [
+      "Setva",
+      "Rast",
+      "Cvetanje",
+      "Berba",
+      "Ekstrakcija",
+      "Kozmeticki proizvod"
+    ],
+    "currentStage": "Extraction"
+  },
+  "sustainabilityMetrics": [
+    {
+      "label": "Ustedjena voda",
+      "value": 34,
+      "unit": "%"
+    },
+    {
+      "label": "Smanjenje ugljenicnog otiska",
+      "value": 28,
+      "unit": "%"
+    },
+    {
+      "label": "Udeo obnovljive energije",
+      "value": 67,
+      "unit": "%"
+    },
+    {
+      "label": "Indeks biodiverziteta",
+      "value": 82,
+      "unit": "/100"
+    }
+  ],
+  "defaultParcelId": "Parcel B",
+  "parcelSelectorOptions": [
+    {
+      "id": "Parcel A",
+      "label": "Parcela A - Severno polje"
+    },
+    {
+      "id": "Parcel B",
+      "label": "Parcela B - Istocno polje"
+    },
+    {
+      "id": "Parcel C",
+      "label": "Parcela C - Recna parcela"
+    },
+    {
+      "id": "Parcel D",
+      "label": "Parcela D - Juzni greben"
+    }
+  ],
+  "parcelDashboards": {}
+}
